@@ -1,0 +1,14 @@
+.seat-card {
+ transition: all 0.3s ease;
+}
+.seat-card:hover {
+ transform: translateY(-4px);
+ box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+}
+.hero-bg {
+ background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+ url('https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1600');
+ background-size: cover;
+ background-position: center;
+ background-attachment: fixed;
+}

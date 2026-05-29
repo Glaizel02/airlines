@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+body {
+ font-family: 'Inter', system-ui, sans-serif;
+}
+.heading-font {
+ font-family: 'Playfair Display', serif;
+}
+.hero-bg {
+ background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1507812984078-917a274065be?w=2000');
+ background-size: cover;
+ background-position: center;
+}
+@media (max-width: 768px) {
+ .hero-bg {
+ min-height: 100vh;
+ height: auto;
+ }
+}
+/* Search input inline expand */
+.nav-search-input.expanded {
+ width: 160px;
+ opacity: 1;
+ padding: 8px 16px;
+ margin-right: 4px;
+}
+@media (min-width: 640px) {
+ .nav-search-input.expanded {
+ width: 220px;
+ }
+}
+@media (min-width: 1024px) {
+ .nav-search-input.expanded {
+ width: 260px;
+ }
+}
+/* Cart sidebar */
+.cart-open {
+ transform: translateX(0) !important;
+}

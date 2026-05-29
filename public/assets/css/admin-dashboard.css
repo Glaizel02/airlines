@@ -1,0 +1,176 @@
+.ad-stat-card {
+ background: #fff;
+ border-radius: 14px;
+ padding: 20px;
+ border: 1px solid #f1f5f9;
+ box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+ display: flex;
+ align-items: center;
+ gap: 14px;
+}
+.ad-stat-icon {
+ width: 48px;
+ height: 48px;
+ border-radius: 14px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 22px;
+ flex-shrink: 0;
+}
+.ad-stat-icon.purple { background: #f5f3ff; color: #7c3aed; }
+.ad-stat-icon.rose { background: #fff1f2; color: #e11d48; }
+.ad-stat-icon.blue { background: #eff6ff; color: #2563eb; }
+.ad-stat-icon.emerald { background: #ecfdf5; color: #059669; }
+.ad-stat-value {
+ font-size: 22px;
+ font-weight: 800;
+ color: #1e293b;
+ line-height: 1.2;
+}
+.ad-stat-label {
+ font-size: 10px;
+ font-weight: 600;
+ color: #94a3b8;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+.ad-stat-card-sm {
+ background: #fff;
+ border-radius: 14px;
+ padding: 16px 20px;
+ border: 1px solid #f1f5f9;
+ box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+}
+/* Chart */
+.ad-chart {
+ height: 200px;
+ display: flex;
+ align-items: flex-end;
+ gap: 8px;
+ padding-top: 10px;
+}
+.ad-chart-bar-wrap {
+ flex: 1;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 6px;
+ height: 100%;
+ justify-content: flex-end;
+}
+.ad-chart-bar {
+ width: 100%;
+ max-width: 40px;
+ border-radius: 6px 6px 0 0;
+ background: linear-gradient(180deg, #e11d48, #f43f5e);
+ transition: height 0.6s ease;
+ min-height: 4px;
+}
+.ad-chart-label {
+ font-size: 10px;
+ font-weight: 600;
+ color: #94a3b8;
+}
+.ad-chart-value {
+ font-size: 9px;
+ font-weight: 700;
+ color: #475569;
+}
+/* Status breakdown */
+.ad-status-item {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+}
+.ad-status-dot {
+ width: 10px;
+ height: 10px;
+ border-radius: 3px;
+ flex-shrink: 0;
+}
+.ad-status-dot.pending { background: #f59e0b; }
+.ad-status-dot.confirmed { background: #10b981; }
+.ad-status-dot.cancelled { background: #ef4444; }
+.ad-status-dot.completed { background: #3b82f6; }
+.ad-status-name {
+ flex: 1;
+ font-size: 12px;
+ font-weight: 600;
+ color: #475569;
+ text-transform: capitalize;
+}
+.ad-status-count {
+ font-size: 13px;
+ font-weight: 800;
+ color: #1e293b;
+}
+.ad-status-bar-bg {
+ flex: 2;
+ height: 6px;
+ background: #f1f5f9;
+ border-radius: 3px;
+ overflow: hidden;
+}
+.ad-status-bar-fill {
+ height: 100%;
+ border-radius: 3px;
+ transition: width 0.6s ease;
+}
+.ad-status-bar-fill.pending { background: #f59e0b; }
+.ad-status-bar-fill.confirmed { background: #10b981; }
+.ad-status-bar-fill.cancelled { background: #ef4444; }
+.ad-status-bar-fill.completed { background: #3b82f6; }
+/* Activity */
+.ad-activity-item {
+ display: flex;
+ align-items: flex-start;
+ gap: 12px;
+ padding: 10px 0;
+ border-bottom: 1px solid #f8fafc;
+}
+.ad-activity-item:last-child { border-bottom: none; }
+.ad-activity-dot {
+ width: 8px;
+ height: 8px;
+ border-radius: 50%;
+ margin-top: 5px;
+ flex-shrink: 0;
+}
+.ad-activity-dot.UPDATE { background: #3b82f6; }
+.ad-activity-dot.CREATE { background: #10b981; }
+.ad-activity-dot.DELETE { background: #ef4444; }
+.ad-activity-dot.PAYMENT { background: #7c3aed; }
+.ad-activity-dot.ADDON_REQUESTED { background: #f59e0b; }
+.ad-activity-dot.ADDON_CONFIRMED { background: #10b981; }
+.ad-activity-dot.ADDON_REJECTED { background: #ef4444; }
+.ad-activity-dot.SEAT_ASSIGNED { background: #0ea5e9; }
+.ad-activity-text {
+ font-size: 12px;
+ color: #334155;
+ line-height: 1.4;
+}
+.ad-activity-text strong { color: #1e293b; }
+.ad-activity-time {
+ font-size: 10px;
+ color: #94a3b8;
+ margin-top: 2px;
+}
+/* Table status */
+.ad-tbl-status {
+ display: inline-flex;
+ padding: 3px 8px;
+ border-radius: 4px;
+ font-size: 10px;
+ font-weight: 700;
+ text-transform: uppercase;
+}
+.ad-tbl-status.confirmed { background: #ecfdf5; color: #065f46; }
+.ad-tbl-status.pending { background: #fef3c7; color: #92400e; }
+.ad-tbl-status.cancelled { background: #fee2e2; color: #991b1b; }
+.ad-tbl-status.completed { background: #eff6ff; color: #1e40af; }
+@media (max-width: 640px) {
+ .ad-stat-card { padding: 14px; }
+ .ad-stat-value { font-size: 18px; }
+ .ad-chart { height: 140px; }
+}

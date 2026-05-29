@@ -1,0 +1,16 @@
+@media (max-width: 1024px) {
+ #sidebar {
+ position: fixed;
+ top: 0;
+ left: 0;
+ z-index: 50;
+ transform: translateX(-100%);
+ }
+}
+.sidebar-scroll {
+ scrollbar-width: none;
+ -ms-overflow-style: none;
+}
+.sidebar-scroll::-webkit-scrollbar {
+ display: none;
+}

@@ -1,0 +1,9 @@
+.contact-input {
+ transition: all 0.3s ease;
+ border: 1px solid #e5e7eb;
+}
+.contact-input:focus {
+ border-color: #e11d48;
+ box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.05);
+ outline: none;
+}

@@ -1,0 +1,18 @@
+.ref-badge {
+ display:inline-flex;align-items:center;padding:3px 8px;border-radius:5px;
+ font-size:10px;font-weight:700;background:#f8fafc;color:#334155;
+ border:1px solid #e2e8f0;font-family:monospace;letter-spacing:0.5px;
+}
+.class-badge {
+ display:inline-flex;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;text-transform:capitalize;
+}
+.class-economy{background:#eff6ff;color:#1d4ed8;}
+.class-business{background:#faf5ff;color:#7c3aed;}
+.class-first{background:#fffbeb;color:#b45309;}
+.status-pending{display:inline-flex;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;background:#fffbeb;color:#b45309;}
+.status-confirmed{display:inline-flex;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;background:#ecfdf5;color:#065f46;}
+.status-cancelled{display:inline-flex;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;background:#fef2f2;color:#991b1b;}
+.status-completed{display:inline-flex;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;background:#eff6ff;color:#1d4ed8;}
+.action-btn{width:30px;height:30px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #e2e8f0;background:#fff;cursor:pointer;transition:all 0.15s;color:#64748b;}
+.action-btn:hover{background:#f8fafc;color:#e11d48;border-color:#fecdd3;}
+.mobile-card{background:#fff;border:1px solid #f1f5f9;border-radius:12px;padding:14px;}
